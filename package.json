@@ -1,0 +1,26 @@
+{
+  "name": "exercicio-factory-method",
+  "version": "1.0.0",
+  "description": "Exercício prático sobre Design Patterns e o padrão de projeto Factory Method (curso de Backend JS do programa Bolsa Futuro Digital).",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/marianaarodrigues/exercicio-factory-method.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/marianaarodrigues/exercicio-factory-method/issues"
+  },
+  "homepage": "https://github.com/marianaarodrigues/exercicio-factory-method#readme",
+  "devDependencies": {
+    "@types/node": "^24.10.0",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.9.3"
+  }
+}
